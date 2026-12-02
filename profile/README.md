@@ -6,8 +6,8 @@ We build small, easy-to-use tools and port open-source projects to new languages
 
 ### Fonts
 
-- [FontLoader](https://github.com/CopilotForge/FontLoader) temporarily loads fonts on Windows without installing them permanently.
 - [FontLens](https://github.com/CopilotForge/FontLens) lets you preview and compare fonts and check character coverage offline on Windows.
+- [FontLoader](https://github.com/CopilotForge/FontLoader) temporarily loads fonts on Windows without installing them permanently.
 
 ### Subtitles and media
 
